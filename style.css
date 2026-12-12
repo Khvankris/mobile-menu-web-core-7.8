@@ -1,0 +1,56 @@
+*,*::before,*::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.menu{
+    width: 320px;
+    background-color:#FFFFFF ;
+    box-shadow: 16px 0px 52px #0E185033;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.menu__search{
+    display: flex;
+    gap: 20px;
+    margin: 24px;
+}
+
+.list{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.list__navigation{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 24px;
+}
+
+.list__name{
+    list-style: none;
+}
+
+.list__name a{
+    text-decoration: none;
+    color: #1B1C21;
+}
+
+.contacts{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 24px;
+    
+}
+
+.contacts__method{
+    display: flex;
+    gap: 20px;
+}
