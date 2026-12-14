@@ -79,6 +79,15 @@
   color: #1b1c21;
 }
 
+.list__name {
+  transition: all 0.2s ease;
+}
+
+.list__name:hover {
+  transform: scale(1.1);
+  transform-origin: left;
+}
+
 .contacts {
   display: flex;
   flex-direction: column;
@@ -98,4 +107,12 @@
 .language {
   margin-left: 24px;
   margin-bottom: 32px;
+}
+
+.icon {
+  transition: filter 0.5s ease;
+}
+
+.icon:hover {
+  filter: grayscale(100%);
 }
